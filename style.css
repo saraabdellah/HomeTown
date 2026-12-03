@@ -1,0 +1,1985 @@
+
+/* =========================================================
+   SARA ABDELLAH — HAWASSA HOMETOWN WEBSITE
+   HTML + CSS ONLY
+   Responsive design: desktop, tablet and mobile
+========================================================= */
+
+
+/* =========================================================
+   GLOBAL SETTINGS
+========================================================= */
+
+:root {
+    --forest: #123b2b;
+    --forest-dark: #071f16;
+    --green: #245840;
+    --sage: #eaf0e8;
+    --cream: #fbfaf6;
+    --gold: #d4aa55;
+    --gold-light: #e5c77f;
+    --white: #ffffff;
+    --text: #26362e;
+    --muted: #657269;
+    --border: #e1e8df;
+
+    --shadow:
+        0 15px 45px rgba(9, 38, 25, 0.08);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+
+body {
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    color: var(--text);
+
+    background: var(--cream);
+
+    line-height: 1.7;
+}
+
+
+img {
+    display: block;
+
+    width: 100%;
+
+    max-width: 100%;
+}
+
+
+a {
+    color: inherit;
+
+    text-decoration: none;
+}
+
+
+ul {
+    padding: 0;
+}
+
+
+a:focus-visible {
+    outline: 3px solid var(--gold);
+
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+.skip-link {
+    position: absolute;
+
+    top: -100px;
+
+    left: 15px;
+
+    z-index: 999;
+
+    padding: 10px 16px;
+
+    color: var(--white);
+
+    background: var(--forest);
+}
+
+
+.skip-link:focus {
+    top: 15px;
+}
+
+
+/* =========================================================
+   GENERAL SECTIONS
+========================================================= */
+
+.section {
+    padding: 100px 7%;
+}
+
+
+.section-heading {
+    max-width: 780px;
+
+    margin:
+        0 auto 55px;
+
+    text-align: center;
+}
+
+
+.eyebrow {
+    margin-bottom: 15px;
+
+    color: var(--gold);
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+}
+
+
+.section-heading h2,
+.about-content h2,
+.visit-content h2 {
+    margin-bottom: 17px;
+
+    color: var(--forest);
+
+    font-size: clamp(32px, 5vw, 50px);
+
+    line-height: 1.15;
+
+    letter-spacing: -1.5px;
+}
+
+
+.section-heading h2 em,
+.about-content h2 em {
+    color: #ad7d29;
+
+    font-family: Georgia, serif;
+
+    font-weight: 400;
+}
+
+
+.section-heading > p:last-child {
+    color: var(--muted);
+
+    font-size: 15px;
+}
+
+
+em {
+    font-family: Georgia, serif;
+
+    font-weight: 400;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.site-header {
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    background: rgba(251, 250, 246, 0.96);
+
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 5px 25px rgba(5, 30, 19, 0.08);
+}
+
+
+.navbar {
+    max-width: 1350px;
+
+    margin: auto;
+
+    padding: 15px 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+.brand {
+    color: var(--forest);
+
+    font-size: 21px;
+
+    font-weight: 900;
+
+    line-height: 1.1;
+
+    white-space: nowrap;
+}
+
+
+.brand span {
+    color: #b58732;
+}
+
+
+.brand small {
+    display: block;
+
+    margin-top: 5px;
+
+    color: var(--muted);
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+.nav-links {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 24px;
+
+    list-style: none;
+}
+
+
+.nav-links a {
+    position: relative;
+
+    color: var(--text);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+}
+
+
+.nav-links a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -7px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--gold);
+
+    transition: width 0.25s ease;
+}
+
+
+.nav-links a:hover {
+    color: #a87b2e;
+}
+
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    position: relative;
+
+    min-height: 720px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 100px 9%;
+
+    color: var(--white);
+
+    background:
+        url("images/hawassa-city.jpg")
+        center 48% / cover
+        no-repeat;
+}
+
+
+.hero-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4, 25, 17, 0.92) 0%,
+            rgba(4, 25, 17, 0.68) 48%,
+            rgba(4, 25, 17, 0.15) 100%
+        );
+}
+
+
+.hero-content {
+    position: relative;
+
+    z-index: 1;
+
+    max-width: 760px;
+}
+
+
+.hero h1 {
+    margin-bottom: 25px;
+
+    font-size: clamp(48px, 8vw, 90px);
+
+    line-height: 0.98;
+
+    letter-spacing: -3px;
+}
+
+
+.hero h1 em {
+    color: var(--gold-light);
+}
+
+
+.hero-text {
+    max-width: 600px;
+
+    margin-bottom: 35px;
+
+    color: #edf3ee;
+
+    font-size: 17px;
+}
+
+
+.hero-buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+
+.button {
+    min-height: 48px;
+
+    padding: 13px 24px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    border: 1px solid transparent;
+
+    border-radius: 3px;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 0.5px;
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+
+.button:hover {
+    transform: translateY(-3px);
+}
+
+
+.button-gold {
+    color: var(--forest-dark);
+
+    background: var(--gold);
+}
+
+
+.button-gold:hover {
+    background: var(--gold-light);
+}
+
+
+.button-outline {
+    color: var(--white);
+
+    border-color: rgba(255, 255, 255, 0.75);
+}
+
+
+.button-outline:hover {
+    color: var(--forest);
+
+    background: var(--white);
+}
+
+
+.button-light {
+    color: var(--forest);
+
+    background: var(--white);
+}
+
+
+.hero-location {
+    position: absolute;
+
+    right: 5%;
+
+    bottom: 25px;
+
+    z-index: 1;
+
+    color: var(--white);
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about-section {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8%;
+
+    background: var(--cream);
+}
+
+
+.about-image {
+    position: relative;
+
+    flex: 1 1 50%;
+}
+
+
+.about-image img {
+    height: 470px;
+
+    object-fit: cover;
+
+    border-radius: 5px;
+
+    box-shadow: var(--shadow);
+}
+
+
+.image-label {
+    position: absolute;
+
+    left: 20px;
+
+    bottom: 20px;
+
+    padding: 9px 15px;
+
+    color: var(--white);
+
+    background:
+        rgba(7, 31, 22, 0.9);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+
+.about-content {
+    flex: 1 1 50%;
+}
+
+
+.about-content p:not(.eyebrow) {
+    margin-bottom: 18px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+}
+
+
+.mini-facts {
+    margin-top: 28px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+
+.mini-facts div {
+    min-width: 120px;
+
+    padding: 15px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    box-shadow: 0 8px 25px rgba(15, 45, 30, 0.04);
+}
+
+
+.mini-facts strong {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: var(--gold);
+
+    font-family: Georgia, serif;
+
+    font-size: 23px;
+}
+
+
+.mini-facts span {
+    color: var(--muted);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.7px;
+}
+
+
+/* =========================================================
+   FACTS
+========================================================= */
+
+.facts {
+    padding: 38px 7%;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    gap: 30px;
+
+    background: var(--forest);
+
+    color: var(--white);
+}
+
+
+.fact {
+    max-width: 350px;
+
+    flex: 1;
+
+    display: flex;
+
+    gap: 16px;
+
+    align-items: flex-start;
+}
+
+
+.fact > span {
+    color: var(--gold);
+
+    font-family: Georgia, serif;
+
+    font-size: 29px;
+}
+
+
+.fact strong {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: var(--white);
+
+    font-size: 14px;
+}
+
+
+.fact p {
+    color: #cfdcd3;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   HISTORY
+========================================================= */
+
+.history-section {
+    background: var(--white);
+}
+
+
+.timeline {
+    max-width: 900px;
+
+    margin: auto;
+}
+
+
+.timeline-item {
+    position: relative;
+
+    display: flex;
+
+    gap: 28px;
+
+    padding: 0 0 35px;
+
+    margin-bottom: 35px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+
+.timeline-item:last-child {
+    border-bottom: 0;
+
+    margin-bottom: 0;
+}
+
+
+.timeline-number {
+    flex: 0 0 65px;
+
+    width: 65px;
+
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--gold);
+
+    background: var(--forest);
+
+    font-family: Georgia, serif;
+
+    font-size: 23px;
+
+    box-shadow:
+        0 8px 25px rgba(12, 44, 28, 0.12);
+}
+
+
+.timeline-content h3 {
+    margin-bottom: 10px;
+
+    color: var(--forest);
+
+    font-family: Georgia, serif;
+
+    font-size: 24px;
+}
+
+
+.timeline-content p {
+    color: var(--muted);
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   CULTURE
+========================================================= */
+
+.culture-section {
+    background: var(--sage);
+}
+
+
+.culture-grid {
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 22px;
+}
+
+
+.culture-card {
+    flex: 1 1 280px;
+
+    padding: 34px;
+
+    background: var(--white);
+
+    border-top: 4px solid var(--gold);
+
+    box-shadow:
+        0 10px 30px rgba(13, 45, 28, 0.06);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.culture-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 18px 40px rgba(13, 45, 28, 0.12);
+}
+
+
+.culture-icon {
+    margin-bottom: 15px;
+
+    color: #b58732;
+
+    font-family: Georgia, serif;
+
+    font-size: 30px;
+}
+
+
+.culture-card h3 {
+    margin-bottom: 12px;
+
+    color: var(--forest);
+
+    font-family: Georgia, serif;
+
+    font-size: 22px;
+}
+
+
+.culture-card p {
+    color: var(--muted);
+
+    font-size: 13px;
+}
+
+
+.culture-quote {
+    max-width: 850px;
+
+    margin: 45px auto 0;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: #dfe8dc;
+
+    color: var(--forest);
+
+    font-family: Georgia, serif;
+
+    font-size: 20px;
+
+    font-style: italic;
+}
+
+
+/* =========================================================
+   ATTRACTIONS
+========================================================= */
+
+.places-section {
+    background: var(--cream);
+}
+
+
+.places-grid {
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+
+.place-card {
+    display: flex;
+
+    align-items: stretch;
+
+    overflow: hidden;
+
+    background: var(--white);
+
+    box-shadow:
+        0 12px 35px rgba(11, 42, 26, 0.07);
+}
+
+
+.place-card.reverse {
+    flex-direction: row-reverse;
+}
+
+
+.place-image {
+    position: relative;
+
+    flex: 1 1 50%;
+}
+
+
+.place-image img {
+    height: 100%;
+
+    min-height: 350px;
+
+    object-fit: cover;
+}
+
+
+.place-image span {
+    position: absolute;
+
+    top: 18px;
+
+    left: 18px;
+
+    padding: 7px 11px;
+
+    color: var(--forest-dark);
+
+    background: var(--gold);
+
+    font-size: 10px;
+
+    font-weight: 900;
+}
+
+
+.place-content {
+    flex: 1 1 50%;
+
+    padding: 45px;
+}
+
+
+.card-label {
+    margin-bottom: 10px;
+
+    color: #a87b2e;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+
+.place-content h3 {
+    margin-bottom: 15px;
+
+    color: var(--forest);
+
+    font-family: Georgia, serif;
+
+    font-size: 34px;
+}
+
+
+.place-content p:not(.card-label) {
+    margin-bottom: 20px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+}
+
+
+.place-content a {
+    color: var(--forest);
+
+    font-size: 12px;
+
+    font-weight: 900;
+}
+
+
+.place-content a:hover {
+    color: #a87b2e;
+}
+
+
+/* =========================================================
+   NATURE FEATURE
+========================================================= */
+
+.nature-feature {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8%;
+
+    padding: 95px 8%;
+
+    color: var(--white);
+
+    background: var(--forest-dark);
+}
+
+
+.nature-image {
+    flex: 1 1 50%;
+}
+
+
+.nature-image img {
+    height: 430px;
+
+    object-fit: cover;
+}
+
+
+.nature-content {
+    flex: 1 1 50%;
+}
+
+
+.nature-content h2 {
+    margin-bottom: 18px;
+
+    color: var(--white);
+
+    font-size: clamp(32px, 5vw, 50px);
+
+    line-height: 1.1;
+}
+
+
+.nature-content > p:not(.eyebrow) {
+    margin-bottom: 22px;
+
+    color: #d4dfd7;
+
+    font-size: 14px;
+}
+
+
+.care-list {
+    list-style: none;
+}
+
+
+.care-list li {
+    padding: 10px 0 10px 25px;
+
+    position: relative;
+
+    color: #edf3ee;
+
+    font-size: 13px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+
+.care-list li::before {
+    content: "✓";
+
+    position: absolute;
+
+    left: 0;
+
+    color: var(--gold);
+
+    font-weight: 900;
+}
+
+
+/* =========================================================
+   FOOD & LIFESTYLE
+========================================================= */
+
+.food-section {
+    background: var(--white);
+}
+
+
+.food-grid {
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 23px;
+}
+
+
+.food-card {
+    flex: 1 1 300px;
+
+    overflow: hidden;
+
+    background: var(--cream);
+
+    border: 1px solid var(--border);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.food-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: var(--shadow);
+}
+
+
+.food-card > img {
+    height: 250px;
+
+    object-fit: cover;
+}
+
+
+.food-content {
+    padding: 28px;
+}
+
+
+.food-number {
+    color: var(--gold);
+
+    font-family: Georgia, serif;
+
+    font-size: 27px;
+}
+
+
+.food-content h3 {
+    margin: 8px 0 10px;
+
+    color: var(--forest);
+
+    font-family: Georgia, serif;
+
+    font-size: 23px;
+}
+
+
+.food-content p {
+    color: var(--muted);
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   GALLERY
+========================================================= */
+
+.gallery-section {
+    background: var(--cream);
+}
+
+
+.gallery {
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+}
+
+
+.gallery figure {
+    position: relative;
+
+    flex: 1 1 250px;
+
+    min-width: 0;
+
+    height: 300px;
+
+    overflow: hidden;
+
+    background: var(--forest);
+}
+
+
+.gallery .gallery-large {
+    flex: 2 1 400px;
+}
+
+
+.gallery img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.5s ease;
+}
+
+
+.gallery figure:hover img {
+    transform: scale(1.07);
+}
+
+
+.gallery figcaption {
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    padding: 50px 20px 17px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            transparent,
+            rgba(0, 0, 0, 0.8)
+        );
+
+    font-size: 13px;
+
+    font-weight: 900;
+}
+
+
+.gallery figcaption span {
+    color: var(--gold-light);
+
+    font-family: Georgia, serif;
+}
+
+
+/* =========================================================
+   WHY HAWASSA
+========================================================= */
+
+.why-hawassa {
+    padding: 90px 8%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 50px;
+
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--forest),
+            var(--green)
+        );
+}
+
+
+.why-hawassa h2 {
+    margin-bottom: 12px;
+
+    font-size: clamp(34px, 5vw, 55px);
+}
+
+
+.why-hawassa > div:first-child {
+    max-width: 550px;
+}
+
+
+.why-hawassa > div:first-child > p:last-child {
+    color: #d8e2da;
+
+    font-size: 14px;
+}
+
+
+.big-quote {
+    max-width: 430px;
+
+    position: relative;
+}
+
+
+.big-quote span {
+    color: var(--gold);
+
+    font-family: Georgia, serif;
+
+    font-size: 90px;
+
+    line-height: 0;
+}
+
+
+.big-quote p {
+    color: var(--gold-light);
+
+    font-family: Georgia, serif;
+
+    font-size: 31px;
+
+    font-style: italic;
+}
+
+
+/* =========================================================
+   VISIT
+========================================================= */
+
+.visit-section {
+    padding: 90px 8%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8%;
+
+    background: var(--sage);
+}
+
+
+.visit-content {
+    flex: 1 1 55%;
+}
+
+
+.visit-content h2 {
+    margin-bottom: 18px;
+}
+
+
+.visit-content > p:not(.eyebrow) {
+    max-width: 650px;
+
+    margin-bottom: 28px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+}
+
+
+.location-card {
+    flex: 1 1 40%;
+
+    padding: 32px;
+
+    background: var(--white);
+
+    border-left: 4px solid var(--gold);
+
+    box-shadow:
+        0 12px 35px rgba(14, 48, 34, 0.07);
+}
+
+
+.location-card h3 {
+    margin-bottom: 20px;
+
+    color: var(--forest);
+
+    font-family: Georgia, serif;
+
+    font-size: 24px;
+}
+
+
+.location-row {
+    padding: 11px 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    border-bottom: 1px solid var(--border);
+
+    font-size: 12px;
+}
+
+
+.location-row strong {
+    color: var(--forest);
+}
+
+
+.location-row span {
+    color: var(--muted);
+
+    text-align: right;
+}
+
+
+/* =========================================================
+   CLOSING
+========================================================= */
+
+.closing {
+    padding: 90px 7%;
+
+    text-align: center;
+
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            120deg,
+            #123b2b,
+            #245840
+        );
+}
+
+
+.closing h2 {
+    margin-bottom: 30px;
+
+    font-size: clamp(34px, 5vw, 56px);
+
+    line-height: 1.15;
+}
+
+
+.closing h2 em {
+    color: var(--gold-light);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+    padding: 55px 7% 20px;
+
+    color: var(--white);
+
+    background: #061e15;
+}
+
+
+.footer-top {
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding-bottom: 40px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: space-between;
+
+    gap: 45px;
+}
+
+
+.footer-brand {
+    flex: 2 1 300px;
+}
+
+
+.brand-footer {
+    display: inline-block;
+
+    margin-bottom: 15px;
+
+    color: var(--white);
+}
+
+
+.footer-brand p {
+    max-width: 350px;
+
+    color: #c1d0c5;
+
+    font-size: 12px;
+}
+
+
+.footer-top > div:not(.footer-brand) {
+    flex: 1 1 160px;
+}
+
+
+.footer h3 {
+    margin-bottom: 15px;
+
+    font-size: 13px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+
+.footer ul {
+    list-style: none;
+}
+
+
+.footer li {
+    margin-bottom: 9px;
+}
+
+
+.footer li a {
+    color: #c1d0c5;
+
+    font-size: 12px;
+}
+
+
+.footer li a:hover {
+    color: var(--gold);
+}
+
+
+.footer-bottom {
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding-top: 18px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    border-top:
+        1px solid rgba(255, 255, 255, 0.15);
+}
+
+
+.footer-bottom p,
+.footer-bottom a {
+    color: #c1d0c5;
+
+    font-size: 10px;
+}
+
+
+.footer-bottom a:hover {
+    color: var(--gold);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+
+    .nav-links {
+        justify-content: center;
+
+        gap: 15px 20px;
+    }
+
+
+    .hero {
+        min-height: 650px;
+    }
+
+
+    .about-section,
+    .nature-feature,
+    .visit-section {
+        gap: 40px;
+    }
+
+
+    .place-content {
+        padding: 32px;
+    }
+
+
+    .place-content h3 {
+        font-size: 29px;
+    }
+
+
+    .gallery figure {
+        flex-basis: 300px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 680px) {
+
+    html {
+        scroll-padding-top: 140px;
+    }
+
+
+    .section {
+        padding: 70px 6%;
+    }
+
+
+    /* Navigation */
+
+    .navbar {
+        padding: 14px 5%;
+
+        gap: 13px;
+    }
+
+
+    .brand {
+        font-size: 19px;
+    }
+
+
+    .nav-links {
+        gap: 9px 14px;
+    }
+
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+
+    .nav-links a::after {
+        display: none;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 620px;
+
+        padding: 80px 7%;
+
+        background-position: 60% center;
+    }
+
+
+    .hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(4, 25, 17, 0.91),
+                rgba(4, 25, 17, 0.48)
+            );
+    }
+
+
+    .hero h1 {
+        font-size: clamp(45px, 14vw, 62px);
+
+        letter-spacing: -2px;
+    }
+
+
+    .hero-text {
+        font-size: 14px;
+    }
+
+
+    .hero-buttons {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .button {
+        min-height: 45px;
+
+        padding: 11px 19px;
+    }
+
+
+    .hero-location {
+        left: 7%;
+
+        right: auto;
+
+        font-size: 7px;
+    }
+
+
+    /* About */
+
+    .about-section {
+        flex-direction: column;
+
+        padding: 70px 7%;
+    }
+
+
+    .about-image,
+    .about-content {
+        width: 100%;
+
+        flex: auto;
+    }
+
+
+    .about-image img {
+        height: 310px;
+    }
+
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+
+    .mini-facts {
+        display: grid;
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 8px;
+    }
+
+
+    .mini-facts div {
+        min-width: 0;
+
+        padding: 12px 9px;
+    }
+
+
+    .mini-facts span {
+        font-size: 8px;
+    }
+
+
+    /* Facts */
+
+    .facts {
+        flex-direction: column;
+
+        padding: 38px 8%;
+
+        gap: 25px;
+    }
+
+
+    .fact {
+        max-width: none;
+    }
+
+
+    /* History */
+
+    .timeline-item {
+        gap: 18px;
+    }
+
+
+    .timeline-number {
+        flex: 0 0 52px;
+
+        width: 52px;
+
+        height: 52px;
+
+        font-size: 19px;
+    }
+
+
+    .timeline-content h3 {
+        font-size: 20px;
+    }
+
+
+    /* Culture */
+
+    .culture-grid {
+        flex-direction: column;
+    }
+
+
+    .culture-card {
+        flex: auto;
+    }
+
+
+    .culture-quote {
+        padding: 23px;
+
+        font-size: 17px;
+    }
+
+
+    /* Places */
+
+    .place-card,
+    .place-card.reverse {
+        flex-direction: column;
+    }
+
+
+    .place-image img {
+        height: 270px;
+
+        min-height: 0;
+    }
+
+
+    .place-content {
+        padding: 28px 24px;
+    }
+
+
+    .place-content h3 {
+        font-size: 29px;
+    }
+
+
+    /* Nature */
+
+    .nature-feature {
+        flex-direction: column;
+
+        padding: 70px 7%;
+    }
+
+
+    .nature-image,
+    .nature-content {
+        width: 100%;
+
+        flex: auto;
+    }
+
+
+    .nature-image img {
+        height: 290px;
+    }
+
+
+    .nature-content h2 {
+        font-size: 35px;
+    }
+
+
+    /* Food */
+
+    .food-grid {
+        flex-direction: column;
+    }
+
+
+    .food-card {
+        flex: auto;
+    }
+
+
+    /* Gallery */
+
+    .gallery {
+        flex-direction: column;
+    }
+
+
+    .gallery figure,
+    .gallery .gallery-large {
+        flex: auto;
+
+        width: 100%;
+
+        height: 270px;
+    }
+
+
+    /* Why Hawassa */
+
+    .why-hawassa {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 70px 7%;
+    }
+
+
+    .big-quote p {
+        font-size: 25px;
+    }
+
+
+    /* Visit */
+
+    .visit-section {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        padding: 70px 7%;
+    }
+
+
+    .visit-content,
+    .location-card {
+        width: 100%;
+
+        flex: auto;
+    }
+
+
+    .location-card {
+        padding: 25px;
+    }
+
+
+    /* Closing */
+
+    .closing {
+        padding: 70px 7%;
+    }
+
+
+    .closing h2 {
+        font-size: 36px;
+    }
+
+
+    /* Footer */
+
+    .footer-top {
+        flex-direction: column;
+
+        gap: 30px;
+    }
+
+
+    .footer-bottom {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+
+        animation-duration: 0.01ms !important;
+    }
+
+}
