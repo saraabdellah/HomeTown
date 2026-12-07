@@ -1,767 +1,189 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-        content="Explore Hawassa, the beautiful lakeside hometown of Sara Abdellah, including its history, culture, attractions, food, lifestyle and natural beauty.">
+    <meta name="description" content="Discover Hawassa, Ethiopia. Explore Lake Hawassa, Sidama culture, local food, history and beautiful tourist attractions.">
 
     <meta name="author" content="Sara Abdellah">
 
-    <title>Sara Abdellah | Hawassa Hometown</title>
+    <title>Sara Abdellah | Discover Hawassa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
-
 <body>
 
-    <!-- Skip link for accessibility -->
-    <a class="skip-link" href="#main-content">
-        Skip to main content
-    </a>
-
-
-    <!-- =========================
-         HEADER & NAVIGATION
-    ========================== -->
-
+    <!-- HEADER AND NAVIGATION -->
     <header class="site-header">
-
-        <nav class="navbar" aria-label="Main navigation">
+        <nav class="navbar container" aria-label="Main navigation">
 
             <a href="#home" class="brand">
-                Sara<span>Abdellah</span>
-                <small>MY HAWASSA · ETHIOPIA</small>
+                <span class="brand-mark">H</span>
+                <span>
+                    DISCOVER <strong>HAWASSA</strong>
+                    <small>Sara Abdellah's Hometown</small>
+                </span>
             </a>
 
+            <!-- CSS-only mobile menu -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <label for="menu-toggle" class="menu-button"
+                   aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
 
             <ul class="nav-links">
-
-                <li>
-                    <a href="#home">Home</a>
-                </li>
-
-                <li>
-                    <a href="#about">About</a>
-                </li>
-
-                <li>
-                    <a href="#history">History</a>
-                </li>
-
-                <li>
-                    <a href="#culture">Culture</a>
-                </li>
-
-                <li>
-                    <a href="#places">Attractions</a>
-                </li>
-
-                <li>
-                    <a href="#food">Food & Life</a>
-                </li>
-
-                <li>
-                    <a href="#gallery">Gallery</a>
-                </li>
-
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="#culture">Culture</a></li>
+                <li><a href="#attractions">Attractions</a></li>
+                <li><a href="#food">Food & Life</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact" class="nav-contact">Explore</a></li>
             </ul>
 
         </nav>
-
     </header>
 
 
+    <main>
 
-    <main id="main-content">
-
-
-        <!-- =========================
-             HERO SECTION
-        ========================== -->
-
+        <!-- HERO / HOME -->
         <section class="hero" id="home">
 
             <div class="hero-overlay"></div>
 
-            <div class="hero-content">
+            <div class="container hero-content">
 
-                <p class="eyebrow">
-                    WELCOME TO MY HOMETOWN
+                <p class="eyebrow light">
+                    SIDAMA REGION · ETHIOPIA
                 </p>
 
                 <h1>
-                    Discover <br>
-                    <em>Hawassa.</em>
+                    Discover the beauty<br>
+                    of <em>Hawassa.</em>
                 </h1>
 
-                <p class="hero-text">
-                    A beautiful lakeside city where nature, culture,
-                    community and everyday life come together.
+                <p class="hero-intro">
+                    A beautiful lakeside city where nature, culture
+                    and community come together. Discover the
+                    charm of my hometown in the heart of southern Ethiopia.
                 </p>
 
-
-                <div class="hero-buttons">
-
-                    <a href="#about" class="button button-gold">
-                        Explore Hawassa ↓
+                <div class="hero-actions">
+                    <a href="#attractions" class="button button-light">
+                        Explore Hawassa <span>→</span>
                     </a>
 
-                    <a href="#places" class="button button-outline">
-                        Discover places
+                    <a href="#about" class="text-link light-link">
+                        Discover our story →
                     </a>
-
                 </div>
 
             </div>
 
-
-            <div class="hero-location">
-                HAWASSA · SIDAMA REGION · ETHIOPIA
+            <div class="hero-note">
+                THE BEAUTY OF THE RIFT VALLEY
             </div>
+
+            <a href="#about" class="scroll-cue" aria-label="Scroll down">
+                ↓
+            </a>
 
         </section>
 
 
+        <!-- INTRODUCTION -->
+        <section class="intro-strip">
+            <div class="container intro-grid">
 
-        <!-- =========================
-             INTRODUCTION
-        ========================== -->
-
-        <section class="section about-section" id="about">
-
-            <div class="about-image">
-
-                <img src="images/awassa-pic.png"
-                    alt="Beautiful view of Hawassa city"
-                    loading="lazy">
-
-                <div class="image-label">
-                    My hometown
-                </div>
-
-            </div>
-
-
-            <article class="about-content">
-
-                <p class="eyebrow">
-                    ABOUT HAWASSA
-                </p>
-
-                <h2>
-                    A city beside the water,
-                    <em>a place to call home.</em>
-                </h2>
-
-                <p>
-                    Hawassa is a beautiful city in southern Ethiopia and
-                    the capital of the Sidama Region. It is located beside
-                    Lake Hawassa in the Great Rift Valley.
+                <p class="eyebrow light">
+                    A CITY TO REMEMBER
                 </p>
 
                 <p>
-                    The city is known for its peaceful lake, beautiful
-                    natural surroundings, active streets, diverse communities
-                    and welcoming atmosphere. For me, Hawassa is more than
-                    a location on a map. It is a place connected with
-                    memories, people, culture and everyday life.
+                    More than a destination, Hawassa is a place of
+                    peaceful waters, welcoming people, beautiful
+                    landscapes and rich cultural traditions.
                 </p>
 
-                <div class="mini-facts">
+                <span class="intro-number">01 <i>/ 06</i></span>
 
-                    <div>
-                        <strong>01</strong>
-                        <span>Lakeside City</span>
-                    </div>
-
-                    <div>
-                        <strong>02</strong>
-                        <span>Sidama Region</span>
-                    </div>
-
-                    <div>
-                        <strong>03</strong>
-                        <span>Southern Ethiopia</span>
-                    </div>
-
-                </div>
-
-            </article>
-
+            </div>
         </section>
 
 
-
-        <!-- =========================
-             QUICK FACTS
-        ========================== -->
-
-        <section class="facts">
-
-            <article class="fact">
-                <span>01</span>
-                <div>
-                    <strong>Lake Hawassa</strong>
-                    <p>A natural treasure at the heart of the city.</p>
-                </div>
-            </article>
-
-
-            <article class="fact">
-                <span>02</span>
-                <div>
-                    <strong>Sidama Culture</strong>
-                    <p>A rich cultural heritage and community traditions.</p>
-                </div>
-            </article>
-
-
-            <article class="fact">
-                <span>03</span>
-                <div>
-                    <strong>Great Rift Valley</strong>
-                    <p>A remarkable natural setting in Ethiopia.</p>
-                </div>
-            </article>
-
-        </section>
-
-
-
-        <!-- =========================
-             HISTORY
-        ========================== -->
-
-        <section class="section history-section" id="history">
-
+        <!-- ABOUT HAWASSA -->
+        <section class="section container" id="about">
             <div class="section-heading">
-
-                <p class="eyebrow">
-                    OUR STORY
-                </p>
+                <p class="eyebrow">WELCOME TO MY HOMETOWN</p>
 
                 <h2>
-                    The history of Hawassa
+                    A city full of beauty.<br>
+                    <em>A place full of life.</em>
                 </h2>
-
-                <p>
-                    From a lakeside town to a growing regional city.
-                </p>
-
             </div>
 
+            <div class="about-layout">
 
-            <div class="timeline">
+                <div class="about-photo-wrap">
+                    <img src="images/awassa-city.jpg"
+                         alt="A view of Hawassa city in Ethiopia">
 
-                <article class="timeline-item">
+                    <span class="photo-caption">
+                        HAWASSA · SIDAMA · ETHIOPIA
+                    </span>
+                </div>
 
-                    <div class="timeline-number">
-                        01
-                    </div>
+                <article class="about-copy">
 
-                    <div class="timeline-content">
-
-                        <h3>
-                            A city beside the lake
-                        </h3>
-
-                        <p>
-                            Hawassa was established in 1952 Ethiopian
-                            Calendar, corresponding to 1960 in the Gregorian
-                            calendar. Its development was closely connected
-                            with its location beside Lake Hawassa.
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <article class="timeline-item">
-
-                    <div class="timeline-number">
-                        02
-                    </div>
-
-                    <div class="timeline-content">
-
-                        <h3>
-                            Growing into a regional centre
-                        </h3>
-
-                        <p>
-                            Over time, Hawassa developed into an important
-                            centre for administration, education, business,
-                            tourism and community life.
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <article class="timeline-item">
-
-                    <div class="timeline-number">
-                        03
-                    </div>
-
-                    <div class="timeline-content">
-
-                        <h3>
-                            Hawassa today
-                        </h3>
-
-                        <p>
-                            Today, the city combines modern development
-                            with natural beauty. Lake Hawassa, public spaces,
-                            markets, businesses and surrounding communities
-                            all contribute to its unique identity.
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =========================
-             CULTURE
-        ========================== -->
-
-        <section class="section culture-section" id="culture">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">
-                    PEOPLE & HERITAGE
-                </p>
-
-                <h2>
-                    The culture of Hawassa
-                </h2>
-
-                <p>
-                    The heart of a hometown is found in its people,
-                    traditions and shared way of life.
-                </p>
-
-            </div>
-
-
-            <div class="culture-grid">
-
-                <article class="culture-card">
-
-                    <div class="culture-icon">
-                        01
-                    </div>
-
-                    <h3>
-                        Sidama Heritage
-                    </h3>
-
-                    <p>
-                        Hawassa is the capital of Sidama Region.
-                        Sidama cultural life includes language,
-                        traditions, music, dance and community values.
+                    <p class="lead">
+                        Located beside the beautiful Lake Hawassa,
+                        this city combines natural beauty with
+                        the energy of modern urban life.
                     </p>
 
-                </article>
-
-
-                <article class="culture-card">
-
-                    <div class="culture-icon">
-                        02
-                    </div>
-
-                    <h3>
-                        Fichee-Chambalaalla
-                    </h3>
-
                     <p>
-                        Fichee-Chambalaalla is an important Sidama
-                        New Year celebration connected with cultural
-                        identity, community and tradition.
+                        Hawassa is the capital of the Sidama Region
+                        in southern Ethiopia. It is known for its
+                        peaceful lakeside environment, green
+                        surroundings, friendly communities and
+                        beautiful natural scenery.
                     </p>
 
-                </article>
-
-
-                <article class="culture-card">
-
-                    <div class="culture-icon">
-                        03
-                    </div>
-
-                    <h3>
-                        Community Life
-                    </h3>
-
                     <p>
-                        Family, friendship, markets, education,
-                        neighbourhoods and community relationships
-                        are important parts of everyday life in Hawassa.
+                        The city is also an important centre for
+                        education, business, administration and
+                        tourism. Its location in the Great Rift Valley
+                        makes it a special place for visitors and residents.
                     </p>
 
-                </article>
-
-            </div>
-
-
-            <div class="culture-quote">
-
-                <p>
-                    “A hometown is not only a place.
-                    It is the people, memories and stories
-                    that make us feel at home.”
-                </p>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =========================
-             TOURIST ATTRACTIONS
-        ========================== -->
-
-        <section class="section places-section" id="places">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">
-                    PLACES TO EXPLORE
-                </p>
-
-                <h2>
-                    Discover Hawassa
-                </h2>
-
-                <p>
-                    Natural beauty and memorable places are part
-                    of what makes the city special.
-                </p>
-
-            </div>
-
-
-            <div class="places-grid">
-
-
-                <!-- Lake Hawassa -->
-
-                <article class="place-card">
-
-                    <div class="place-image">
-
-                        <img src="images/lake-awassa.jpg"
-                            alt="Lake Hawassa and its beautiful shoreline"
-                            loading="lazy">
-
-                        <span>
-                            01
-                        </span>
-
-                    </div>
-
-                    <div class="place-content">
-
-                        <p class="card-label">
-                            LAKE & NATURE
-                        </p>
-
-                        <h3>
-                            Lake Hawassa
-                        </h3>
-
-                        <p>
-                            Lake Hawassa is one of the defining natural
-                            features of the city. The lake creates a
-                            beautiful environment for visitors and local
-                            residents to enjoy the scenery and lakeside
-                            atmosphere.
-                        </p>
-
-                        <a href="#gallery">
-                            See the gallery →
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-
-                <!-- Amora Gedel -->
-
-                <article class="place-card reverse">
-
-                    <div class="place-image">
-
-                        <img src="images/abokoda.png"
-                            alt="Birds and boats near Amora Gedel"
-                            loading="lazy">
-
-                        <span>
-                            02
-                        </span>
-
-                    </div>
-
-                    <div class="place-content">
-
-                        <p class="card-label">
-                            WILDLIFE & PARK
-                        </p>
-
-                        <h3>
-                            Amora Gedel
-                        </h3>
-
-                        <p>
-                            Amora Gedel is a well-known lakeside park
-                            and natural area near Hawassa's fish market.
-                            It is associated with green spaces, birds,
-                            monkeys and views of the lake.
-                        </p>
-
-                        <a href="#gallery">
-                            Explore nature →
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-
-                <!-- Fikr Hayk -->
-
-                <article class="place-card">
-
-                    <div class="place-image">
-
-                        <img src="images/fikr-hayk.jpg"
-                            alt="A boat on calm water near Hawassa"
-                            loading="lazy">
-
-                        <span>
-                            03
-                        </span>
-
-                    </div>
-
-                    <div class="place-content">
-
-                        <p class="card-label">
-                            LAKESIDE EXPERIENCE
-                        </p>
-
-                        <h3>
-                            Fikr Hayk
-                        </h3>
-
-                        <p>
-                            Fikr Hayk is another lakeside place connected
-                            with the relaxing atmosphere of Hawassa.
-                            The water, boats and surrounding scenery make
-                            the lakeside an attractive part of the city.
-                        </p>
-
-                        <a href="#visit">
-                            Plan your visit →
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =========================
-             NATURE FEATURE
-        ========================== -->
-
-        <section class="nature-feature">
-
-            <div class="nature-image">
-
-                <img src="images/nature.jpg"
-                    alt="Birds near Lake Hawassa"
-                    loading="lazy">
-
-            </div>
-
-
-            <div class="nature-content">
-
-                <p class="eyebrow">
-                    PROTECT OUR HOME
-                </p>
-
-                <h2>
-                    Nature makes Hawassa special.
-                </h2>
-
-                <p>
-                    Lake Hawassa and the surrounding environment are
-                    important parts of the city's identity. Protecting
-                    these natural spaces helps preserve them for future
-                    generations.
-                </p>
-
-
-                <ul class="care-list">
-
-                    <li>
-                        Keep the lakeshore clean.
-                    </li>
-
-                    <li>
-                        Respect wildlife and natural habitats.
-                    </li>
-
-                    <li>
-                        Avoid littering in public spaces.
-                    </li>
-
-                    <li>
-                        Enjoy nature responsibly.
-                    </li>
-
-                </ul>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =========================
-             FOOD & LIFESTYLE
-        ========================== -->
-
-        <section class="section food-section" id="food">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">
-                    FOOD & EVERYDAY LIFE
-                </p>
-
-                <h2>
-                    Taste & experience Hawassa
-                </h2>
-
-                <p>
-                    Food, markets, friendship and daily activities
-                    are an important part of experiencing a hometown.
-                </p>
-
-            </div>
-
-
-            <div class="food-grid">
-
-
-                <article class="food-card">
-
-                    <img src="images/culture-food.png"
-                        alt="Traditional Ethiopian food"
-                        loading="lazy">
-
-                    <div class="food-content">
-
-                        <span class="food-number">
-                            01
-                        </span>
-
-                        <h3>
-                            Ethiopian Food
-                        </h3>
-
-                        <p>
-                            Ethiopian food is an important part of
-                            everyday social life. Injera, traditional
-                            sauces and different local dishes bring
-                            people together around shared meals.
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-
-                <article class="food-card">
-
-                    <img src="images/lake-awassa.jpg"
-                        alt="Lakeside scene in Hawassa"
-                        loading="lazy">
-
-                    <div class="food-content">
-
-                        <span class="food-number">
-                            02
-                        </span>
-
-                        <h3>
-                            Lakeside Life
-                        </h3>
-
-                        <p>
-                            The lake is closely connected with the
-                            city's lifestyle. People visit the lakeside
-                            to relax, enjoy the scenery, spend time with
-                            friends and experience the atmosphere.
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-
-                <article class="food-card">
-
-                    <img src="images/market.jpg"
-                        alt="Nature and wildlife around Hawassa"
-                        loading="lazy">
-
-                    <div class="food-content">
-
-                        <span class="food-number">
-                            03
-                        </span>
-
-                        <h3>
-                            Markets & Community
-                        </h3>
-
-                        <p>
-                            Markets, shops, schools, businesses and
-                            neighbourhoods create the active rhythm of
-                            everyday life in Hawassa.
-                        </p>
-
+                    <div class="fact-row">
+                        <div>
+                            <strong>01</strong>
+                            <span>Beautiful lake</span>
+                        </div>
+
+                        <div>
+                            <strong>02</strong>
+                            <span>Rich culture</span>
+                        </div>
+
+                        <div>
+                            <strong>03</strong>
+                            <span>Natural beauty</span>
+                        </div>
                     </div>
 
                 </article>
@@ -771,113 +193,103 @@
         </section>
 
 
+        <!-- HISTORY -->
+        <section class="history-section" id="history">
 
-        <!-- =========================
-             GALLERY
-        ========================== -->
+            <div class="container history-layout">
 
-        <section class="section gallery-section" id="gallery">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">
-                    A VISUAL JOURNEY
-                </p>
-
-                <h2>
-                    Hawassa through my eyes
-                </h2>
-
-                <p>
-                    A collection of views representing the beauty
-                    and character of my hometown.
-                </p>
-
-            </div>
-
-
-            <div class="gallery">
-
-
-                <figure class="gallery-large">
-
-                    <img src="images/lake-awassa.jpg"
-                        alt="Lake Hawassa"
-                        loading="lazy">
-
-                    <figcaption>
-                        Lake Hawassa
-                        <span>01</span>
-                    </figcaption>
-
-                </figure>
-
-
-                <figure>
-
-                    <img src="images/abokoda.png"
-                        alt="Birds and boats at Amora Gedel"
-                        loading="lazy">
-
-                    <figcaption>
-                        Amora Gedel
-                        <span>02</span>
-                    </figcaption>
-
-                </figure>
-
-
-                <figure>
-
+                <div class="history-image">
                     <img src="images/awassa-pic.png"
-                        alt="Aerial view of Hawassa city"
-                        loading="lazy">
+                         alt="Hawassa city landscape">
+                </div>
 
-                    <figcaption>
-                        Hawassa City
-                        <span>03</span>
-                    </figcaption>
+                <article class="history-content">
 
-                </figure>
+                    <p class="eyebrow">THE STORY OF OUR CITY</p>
+
+                    <h2>
+                        A history shaped<br>
+                        by <em>time and place.</em>
+                    </h2>
+
+                    <p>
+                        Hawassa developed as a modern town beside
+                        Lake Hawassa and gradually became an
+                        important centre in southern Ethiopia.
+                    </p>
+
+                    <p>
+                        Its location along important transport
+                        routes encouraged the growth of trade,
+                        education and other urban activities.
+                        The city also became an important
+                        administrative centre for the surrounding
+                        communities.
+                    </p>
+
+                    <p>
+                        Today, Hawassa is the capital of the
+                        Sidama Region. It continues to grow while
+                        maintaining its strong connection to
+                        its natural environment and cultural heritage.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
 
 
-                <figure>
+        <!-- CULTURE -->
+        <section class="culture-section" id="culture">
 
-                    <img src="images/fikr-hayk.jpg"
-                        alt="Lakeside scenery"
-                        loading="lazy">
+            <div class="container culture-grid">
 
-                    <figcaption>
-                        Lakeside Life
-                        <span>04</span>
-                    </figcaption>
+                <article class="culture-copy">
+                    <p class="eyebrow light">
+                        ROOTED IN IDENTITY
+                    </p>
 
-                </figure>
+                    <h2>
+                        Culture is our identity.<br>
+                        <em>Tradition is our pride.</em>
+                    </h2>
 
+                    <p>
+                        Hawassa is home to people from different
+                        backgrounds, with Sidama culture playing
+                        an important role in the city's identity.
+                    </p>
 
-                <figure class="gallery-large">
+                    <p>
+                        Traditional music, dance, clothing,
+                        language, food and strong community
+                        relationships are important parts of
+                        everyday cultural life.
+                    </p>
 
-                    <img src="images/culture-food.png"
-                        alt="Traditional Ethiopian food"
-                        loading="lazy">
+                    <p>
+                        One of the most important celebrations
+                        is <strong>Fichee-Chambalaalla</strong>,
+                        the Sidama New Year festival. It represents
+                        unity, reconciliation and the cultural
+                        heritage of the Sidama people.
+                    </p>
 
-                    <figcaption>
-                        Local Food
-                        <span>05</span>
-                    </figcaption>
+                    <a href="#gallery" class="text-link light-link">
+                        Discover our culture →
+                    </a>
 
-                </figure>
+                </article>
 
-
-                <figure>
+                <figure class="culture-image">
 
                     <img src="images/culture.png"
-                        alt="Sidama cultural scene"
-                        loading="lazy">
+                         alt="Traditional Sidama cultural celebration">
 
                     <figcaption>
-                        Sidama Culture
-                        <span>06</span>
+                        Celebrating culture and community
                     </figcaption>
 
                 </figure>
@@ -887,37 +299,506 @@
         </section>
 
 
+        <!-- TOURIST ATTRACTIONS -->
+        <section class="section container" id="attractions">
 
-        <!-- =========================
-             WHY HAWASSA
-        ========================== -->
+            <div class="section-topline">
 
-        <section class="why-hawassa">
+                <div class="section-heading">
+                    <p class="eyebrow">EXPLORE THE CITY</p>
 
-            <div>
+                    <h2>
+                        Beautiful places.<br>
+                        <em>Unforgettable moments.</em>
+                    </h2>
+                </div>
 
-                <p class="eyebrow">
-                    MY HOMETOWN
-                </p>
-
-                <h2>
-                    Why Hawassa?
-                </h2>
-
-                <p>
-                    Because it brings together nature, culture,
-                    community and memories in one special place.
+                <p class="section-aside">
+                    From peaceful lakeside views to beautiful
+                    green spaces, Hawassa has something special
+                    for every visitor.
                 </p>
 
             </div>
 
 
-            <div class="big-quote">
-                <span>“</span>
+            <div class="attraction-grid">
 
-                <p>
-                    Our city, our story,
-                    our home.
+                <article class="attraction-card attraction-large">
+
+                    <img src="images/lake-awassa.jpg"
+                         alt="Lake Hawassa and its beautiful natural surroundings">
+
+                    <div class="card-overlay">
+
+                        <span class="card-index">
+                            01 / NATURE
+                        </span>
+
+                        <h3>Lake Hawassa</h3>
+
+                        <p>
+                            One of the city's most beautiful
+                            attractions. Visitors can enjoy
+                            boat rides, watch birds, see hippos
+                            from a safe distance and appreciate
+                            the peaceful lakeside scenery.
+                        </p>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Lake+Hawassa+Ethiopia"
+                           target="_blank" rel="noopener noreferrer">
+                            Explore location ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="attraction-card">
+
+                    <img src="images/amoragedel.webp"
+                         alt="Amora Gedel natural area in Hawassa">
+
+                    <div class="card-overlay">
+
+                        <span class="card-index">
+                            02 / WILDLIFE
+                        </span>
+
+                        <h3>Amora Gedel</h3>
+                        <p>
+                            A green natural area where visitors
+                            can enjoy birdlife, observe monkeys
+                            and experience the beauty of nature.
+                        </p>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Amora+Gedel+Hawassa"
+                           target="_blank" rel="noopener noreferrer">
+                            Explore location ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="attraction-card">
+
+                    <img src="images/fikr-hayk.jpg"
+                         alt="Lake and surrounding scenery near Hawassa">
+
+                    <div class="card-overlay">
+
+                        <span class="card-index">
+                            03 / SCENERY
+                        </span>
+
+                        <h3>Fikr Hayk</h3>
+
+                        <p>
+                            A beautiful place associated with
+                            the natural scenery of the area.
+                            It offers an opportunity to enjoy
+                            the surrounding landscape.
+                        </p>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Fikr+Hayk+Hawassa"
+                           target="_blank" rel="noopener noreferrer">
+                            Explore location ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="attraction-card">
+
+                    <img src="images/market.jpg"
+                         alt="Local market in Hawassa">
+
+                    <div class="card-overlay">
+
+                        <span class="card-index">
+                            04 / LOCAL LIFE
+                        </span>
+
+                        <h3>Local Markets</h3>
+
+                        <p>
+                            Experience the colourful markets,
+                            local products and everyday activities
+                            that make the city lively.
+                        </p>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Hawassa+market+Ethiopia"
+                           target="_blank" rel="noopener noreferrer">
+                            Find markets ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="small-note">
+                Please respect local communities and follow
+                safety guidance when visiting natural areas
+                and arranging boat trips.
+            </p>
+
+        </section>
+
+
+       <section class="food-section" id="food">
+
+    <div class="container">
+
+        <div class="food-heading">
+            <p class="eyebrow">A TASTE OF THE REGION</p>
+            <h2>Discover Sidama's<br><em>traditional food.</em></h2>
+            <p class="food-intro">
+                Food is an important part of Sidama culture.
+                Explore some traditional dishes and the local
+                flavours that make the region special.
+            </p>
+        </div>
+
+        <div class="food-grid">
+
+            <article class="food-card">
+                <div class="food-card-image">
+                    <img src="images/chukame.jpg"
+                         alt="Traditional Sidama Chukame food">
+                    <span>01</span>
+                </div>
+                <div class="food-card-content">
+                    <h3>Chukame</h3>
+                    <p>
+                        A traditional regional food associated
+                        with enset and the rich food traditions
+                        of the Sidama community.
+                    </p>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <div class="food-card-image">
+                    <img src="images/bursame.jpg"
+                         alt="Traditional Sidama Bursame food">
+                    <span>02</span>
+                </div>
+                <div class="food-card-content">
+                    <h3>Bursame</h3>
+                    <p>
+                        A traditional Sidama dish made with
+                        kocho and other ingredients, reflecting
+                        the region's food heritage.
+                    </p>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <div class="food-card-image">
+                    <img src="images/fish.png"
+                         alt="Fresh fish served in Hawassa">
+                    <span>03</span>
+                </div>
+                <div class="food-card-content">
+                    <h3>Fresh Lake Fish</h3>
+                    <p>
+                        Fresh fish is enjoyed around Lake
+                        Hawassa and served in different
+                        restaurants and local eateries.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- IMAGE GALLERY -->
+        <section class="section container gallery-section" id="gallery">
+
+            <div class="section-topline">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">A VISUAL JOURNEY</p>
+
+                    <h2>
+                        Hawassa through<br>
+                        <em>my eyes.</em>
+                    </h2>
+
+                </div>
+
+                <p class="section-aside">
+                    A collection of beautiful views, local
+                    traditions, wildlife and everyday scenes
+                    that make Hawassa special.
+                </p>
+
+            </div>
+
+
+            <div class="gallery-grid">
+
+                <figure class="gallery-item gallery-tall">
+                    <img src="images/fikr-hayk.jpg"
+                         alt="Beautiful lake scenery">
+                    <figcaption>
+                        <span>01</span> Life by the lake
+                    </figcaption>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <img src="images/awassa-city.jpg"
+                         alt="Hawassa city">
+                    <figcaption>
+                        <span>02</span> Our city
+                    </figcaption>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <img src="images/culture.png"
+                         alt="Sidama cultural celebration">
+                    <figcaption>
+                        <span>03</span> Our culture
+                    </figcaption>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <img src="images/lake-awassa.jpg"
+                         alt="Lake Hawassa">
+                    <figcaption>
+                        <span>04</span> Peaceful waters
+                    </figcaption>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <img src="images/market.jpg"
+                         alt="Hawassa local market">
+                    <figcaption>
+                        <span>05</span> Market life
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="images/culture-food.png"
+                         alt="Traditional Sidama food">
+                    <figcaption>
+                        <span>06</span> Traditional food
+                    </figcaption>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <img src="images/amoragedel.webp"
+                         alt="Amora Gedel natural scenery">
+                    <figcaption>
+                        <span>07</span> Amora Gedel
+                    </figcaption>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <img src="images/awassa-pic.png"
+                         alt="Hawassa landscape">
+                    <figcaption>
+                        <span>08</span> Beautiful Hawassa
+                    </figcaption>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <img src="images/fish.png"
+                         alt="Fresh local fish">
+                    <figcaption>
+                        <span>09</span> Local fish
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- PLAN YOUR VISIT -->
+        <section class="trip-section" id="visit">
+
+            <div class="container">
+
+                <div class="trip-heading">
+
+                    <p class="eyebrow light">
+                        PLAN YOUR JOURNEY
+                    </p>
+
+                    <h2>
+                        Your journey to<br>
+                        <em>Hawassa starts here.</em>
+                    </h2>
+
+                    <p>
+                        Planning to visit? Here are some helpful
+                        places and travel resources to help
+                        you prepare for your journey.
+                    </p>
+
+                </div>
+
+
+                <div class="trip-subheading">
+                    <span>01</span>
+                    <h3>Where to Stay</h3>
+                </div>
+
+
+                <div class="hotel-grid">
+
+                    <article class="hotel-card">
+
+                        <span class="hotel-number">STAY / 01</span>
+
+                        <h4>Haile Resort</h4>
+
+                        <p>
+                            A lakeside resort located near
+                            Lake Hawassa.
+                        </p>
+
+                        <a href="https://hailehotelsandresorts.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            Official website ↗
+                        </a>
+
+                    </article>
+
+
+                    <article class="hotel-card">
+
+                        <span class="hotel-number">STAY / 02</span>
+
+                        <h4>Lewi Resort</h4>
+
+                        <p>
+                            A resort-style accommodation
+                            in the Amora Gedel area.
+                        </p>
+
+                        <a href="https://lewihotelsandresort.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            Official website ↗
+                        </a>
+
+                    </article>
+
+
+                    <article class="hotel-card">
+
+                        <span class="hotel-number">STAY / 03</span>
+
+                        <h4>Rori Hotel</h4>
+
+                        <p>
+                            An accommodation option
+                            located in Hawassa city.
+                        </p>
+
+                        <a href="https://rorihotel.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            Official website ↗
+                        </a>
+
+                    </article>
+
+
+                    <article class="hotel-card">
+
+                        <span class="hotel-number">STAY / 04</span>
+
+                        <h4>South Star International</h4>
+                        <p>
+                            Another accommodation option
+                            in the Hawassa area.
+                        </p>
+
+                        <a href="https://www.google.com/search?q=South+Star+International+Hotel+Hawassa"
+                           target="_blank" rel="noopener noreferrer">
+                            Find hotel details ↗
+                        </a>
+
+                    </article>
+
+                </div>
+
+
+                <div class="travel-options">
+
+                    <article class="travel-option">
+
+                        <span class="travel-icon">✈</span>
+
+                        <div>
+                            <p class="eyebrow light">TRAVEL BY AIR</p>
+
+                            <h3>Ethiopian Airlines</h3>
+
+                            <p>
+                                Visit the official airline website
+                                to explore flight information
+                                and travel options.
+                            </p>
+                        </div>
+
+                        <a href="https://www.ethiopianairlines.com/"
+                           target="_blank" rel="noopener noreferrer"
+                           class="button button-light">
+                            Visit website →
+                        </a>
+
+                    </article>
+
+
+                    <article class="travel-option">
+
+                        <span class="travel-icon">⌖</span>
+
+                        <div>
+                            <p class="eyebrow light">FIND YOUR WAY</p>
+
+                            <h3>Explore Hawassa</h3>
+
+                            <p>
+                                Use Google Maps to discover the
+                                city and plan your journey.
+                            </p>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Hawassa+Sidama+Ethiopia"
+                           target="_blank" rel="noopener noreferrer"
+                           class="button button-outline">
+                            Open city map →
+                        </a>
+
+                    </article>
+
+                </div>
+
+
+                <p class="travel-disclaimer">
+                    This is an independent student guide,
+                    not a booking service. Please confirm
+                    current information directly with providers.
                 </p>
 
             </div>
@@ -925,203 +806,108 @@
         </section>
 
 
+        <!-- CONTACT / LOCATION -->
+        <section class="contact-section container" id="contact">
 
-        <!-- =========================
-             VISIT
-        ========================== -->
+            <div class="contact-copy">
 
-        <section class="visit-section" id="visit">
-
-            <div class="visit-content">
-
-                <p class="eyebrow">
-                    COME AND DISCOVER
-                </p>
+                <p class="eyebrow">COME AND DISCOVER</p>
 
                 <h2>
-                    Experience Hawassa
+                    See you<br>
+                    <em>in Hawassa.</em>
                 </h2>
 
                 <p>
-                    Hawassa is a place where visitors can enjoy
-                    beautiful landscapes, cultural experiences,
-                    lakeside scenery and the energy of everyday
-                    city life.
+                    Hawassa is located in the Sidama Region
+                    of southern Ethiopia, beside the beautiful
+                    Lake Hawassa. Come and experience its
+                    natural beauty and welcoming atmosphere.
                 </p>
 
-                <a href="https://www.hawassa.gov.et/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="button button-gold">
-                    Learn more about Hawassa ↗
+                <div class="contact-detail">
+
+                    <span>LOCATION</span>
+
+                    <strong>
+                        Hawassa, Sidama Region, Ethiopia
+                    </strong>
+
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Hawassa+Sidama+Ethiopia"
+                   target="_blank" rel="noopener noreferrer"
+                   class="button button-dark">
+                    Get directions →
                 </a>
 
             </div>
 
 
-            <aside class="location-card">
+            <div class="map-frame">
 
-                <h3>
-                    Hawassa at a glance
-                </h3>
-
-                <div class="location-row">
-                    <strong>City</strong>
-                    <span>Hawassa</span>
+                <iframe
+                    title="Map showing Hawassa in Ethiopia"
+                    src="https://www.google.com/maps?q=Hawassa%2C%20Sidama%2C%20Ethiopia&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+                <div class="map-caption">
+                    HAWASSA · SIDAMA · ETHIOPIA
                 </div>
 
-                <div class="location-row">
-                    <strong>Region</strong>
-                    <span>Sidama</span>
-                </div>
-
-                <div class="location-row">
-                    <strong>Country</strong>
-                    <span>Ethiopia</span>
-                </div>
-
-                <div class="location-row">
-                    <strong>Setting</strong>
-                    <span>Lake Hawassa</span>
-                </div>
-
-                <div class="location-row">
-                    <strong>Landscape</strong>
-                    <span>Great Rift Valley</span>
-                </div>
-
-            </aside>
-
-        </section>
-
-
-
-        <!-- =========================
-             FINAL MESSAGE
-        ========================== -->
-
-        <section class="closing">
-
-            <p class="eyebrow">
-                HAWASSA · SIDAMA · ETHIOPIA
-            </p>
-
-            <h2>
-                Discover Hawassa.
-                <br>
-                <em>Love where you come from.</em>
-            </h2>
-
-            <a href="#home" class="button button-light">
-                Back to top ↑
-            </a>
+            </div>
 
         </section>
 
     </main>
 
 
+    <!-- FOOTER -->
+    <footer class="site-footer">
 
-    <!-- =========================
-         FOOTER
-    ========================== -->
+        <div class="container footer-top">
 
-    <footer class="footer">
+            <a href="#home" class="brand footer-brand">
 
-        <div class="footer-top">
+                <span class="brand-mark">H</span>
 
+                <span>
+                    DISCOVER <strong>HAWASSA</strong>
+                    <small>A city by the lake</small>
+                </span>
 
-            <div class="footer-brand">
+            </a>
 
-                <a href="#home" class="brand brand-footer">
-                    Sara<span>Abdellah</span>
-                </a>
-
-                <p>
-                    A responsive hometown website created
-                    to celebrate the beauty, culture and
-                    identity of Hawassa.
-                </p>
-
-            </div>
-
-
-            <div>
-
-                <h3>
-                    Explore
-                </h3>
-
-                <ul>
-
-                    <li>
-                        <a href="#about">About</a>
-                    </li>
-
-                    <li>
-                        <a href="#history">History</a>
-                    </li>
-
-                    <li>
-                        <a href="#culture">Culture</a>
-                    </li>
-
-                    <li>
-                        <a href="#places">Attractions</a>
-                    </li>
-
-                </ul>
-
-            </div>
-
-
-            <div>
-
-                <h3>
-                    Discover
-                </h3>
-
-                <ul>
-
-                    <li>
-                        <a href="#food">Food & Life</a>
-                    </li>
-
-                    <li>
-                        <a href="#gallery">Gallery</a>
-                    </li>
-
-                    <li>
-                        <a href="#visit">Visit Hawassa</a>
-                    </li>
-
-                    <li>
-                        <a href="#home">Home</a>
-                    </li>
-
-                </ul>
-
-            </div>
-
-
-        </div>
-
-
-        <div class="footer-bottom">
 
             <p>
-                © 2026 Sara Abdellah · Hometown Website Assignment
+                Made with appreciation for my hometown.
+                <br>
+                <strong>Website designed by Sara Abdellah.</strong>
             </p>
 
-            <a href="#home">
+
+            <a href="#home" class="back-top">
                 Back to top ↑
             </a>
 
         </div>
 
+
+        <div class="container footer-bottom">
+
+            <span>
+                © 2026 Sara Abdellah. All rights reserved.
+            </span>
+
+            <span>
+                Hawassa · Sidama · Ethiopia
+            </span>
+
+        </div>
+
     </footer>
 
-
 </body>
-
 </html>
